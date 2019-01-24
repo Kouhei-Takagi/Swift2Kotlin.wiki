@@ -9,3 +9,4 @@ For example,
 These are all functions now.
 I am developing this app with learning Swift & Kotlin.
 I wish you develop this app not only waiting for my developing app... 
+
